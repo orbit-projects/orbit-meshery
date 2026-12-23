@@ -1,0 +1,27 @@
+name: Bug report
+description: Report reproducible behavior in orbit-meshery.
+body:
+  - type: markdown
+    attributes:
+      value: Do not include tokens, cookies, customer data, or private endpoint details.
+  - type: input
+    id: version
+    attributes:
+      label: Package version or commit
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include expected and actual behavior. Replace credentials and registry data with safe placeholders.
+      render: python
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Python, Meshery, and provider versions
+      description: Include relevant auth settings, never secret values.
+    validations:
+      required: true

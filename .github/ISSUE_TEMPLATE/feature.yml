@@ -1,0 +1,22 @@
+name: Feature proposal
+description: Propose a capability or improvement for orbit-meshery.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem and outcome
+    validations:
+      required: true
+  - type: textarea
+    id: api
+    attributes:
+      label: Meshery API and authorization boundary
+      description: Identify the upstream route, read/write effects, permissions, and supported server versions.
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Failure, security, and compatibility behavior
+    validations:
+      required: true
