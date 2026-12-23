@@ -67,7 +67,8 @@ mypy
 python -m build
 ```
 
-This project is alpha. Fake HTTP transport tests do not establish compatibility with a live Meshery
-Server or its configured identity provider. See the [roadmap](ROADMAP.md) for release gates.
+This project is alpha and supports Python 3.11 through 3.14. Fake HTTP transport tests do not
+establish compatibility with a live Meshery Server or its configured identity provider. See the
+[roadmap](ROADMAP.md) for release gates.
 
 Licensed under Apache-2.0.
