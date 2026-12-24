@@ -5,7 +5,8 @@ alpha release lists and retrieves registered models and lists a model's componen
 deploy designs or change a Meshery registry.
 
 ```bash
-python -m pip install orbit-meshery
+# Run from the Orbit workspace root after checking out this repository.
+python -m pip install -e ./orbit-meshery
 ```
 
 ## Connect and list models
